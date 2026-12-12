@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">GitHub &#32479;&#35745;, Rank: C</title>
-        <desc id="descId">&#33719;&#26631;&#26143;&#25968;: 0, &#32047;&#35745;&#25552;&#20132;&#24635;&#25968;  : 122, &#21457;&#36215;&#30340; PR &#24635;&#25968;: 37, &#25552;&#20986;&#30340; issue &#24635;&#25968;: 1, &#36129;&#29486;&#30340;&#39033;&#30446;&#25968;（&#21435;&#24180;）: 3</desc>
+        <title id="titleId">GitHub &#32479;&#35745;, Rank: C+</title>
+        <desc id="descId">&#33719;&#26631;&#26143;&#25968;: 1, &#32047;&#35745;&#25552;&#20132;&#24635;&#25968;  : 122, &#21457;&#36215;&#30340; PR &#24635;&#25968;: 37, &#25552;&#20986;&#30340; issue &#24635;&#25968;: 1, &#36129;&#29486;&#30340;&#39033;&#30446;&#25968;（&#21435;&#24180;）: 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 220.24218404405065;
+        stroke-dashoffset: 218.59952121864424;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          C
+          C+
         </text>
       
         </g>
@@ -169,7 +169,7 @@
         x="174.01"
         y="12.5"
         data-testid="stars"
-      >0</text>
+      >1</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
